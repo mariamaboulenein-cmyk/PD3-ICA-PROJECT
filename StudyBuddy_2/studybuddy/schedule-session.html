@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schedule session | StudyBuddy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="phone">
+    <main class="screen">
+
+      <a class="back-pill" href="schedule.html">‹ &nbsp;Schedule</a>
+      <h1 class="page-title">Schedule session</h1>
+      <p class="muted">Review your session before confirming.</p>
+      <div class="field"><label>Session</label><div class="input readonly">Calculus 101 study session</div></div>
+      <div class="field"><label>Date</label><div class="input readonly">Saturday, November 21, 2026</div></div>
+      <div class="field"><label>Time</label><div class="input readonly">6:00–7:00 PM · 60 minutes</div></div>
+      <div class="field"><label>Location</label><div class="input readonly">Online · Video call</div></div>
+      <a class="input readonly" href="search.html" style="font-weight:600;color:var(--primary);height:44px;margin-top:14px">Choose study partners &nbsp;›</a>
+      <button class="btn btn-primary" id="confirm-session" style="margin-top:14px">Confirm session</button>
+      <a class="btn btn-secondary" href="schedule.html" style="height:44px">Cancel</a>
+      <a class="btn-link" href="reminders.html">Reminder settings</a>
+    </main>
+    <div class="toast" id="toast"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

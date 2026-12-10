@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create study group | StudyBuddy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="phone">
+    <main class="screen">
+
+      <div>
+        <div class="title-row">
+          <a class="back-arrow" href="groups.html" aria-label="Back">←</a>
+          <h1 class="page-title">Create study groups</h1>
+        </div>
+        <p class="muted" style="margin:8px 0 0 53px">Create a space to learn together</p>
+      </div>
+      <form id="group-form" class="field" style="gap:24px">
+        <div class="field"><label for="group-name">Group name</label><input class="input" id="group-name" placeholder="Your group name..."></div>
+        <div class="field"><label for="course-name">Course name</label><input class="input" id="course-name" placeholder="Your course name..."></div>
+        <div class="field">
+          <label for="description">Description</label>
+          <textarea class="textarea" id="description" placeholder="Describe the purpose of your study group..."></textarea>
+          <p class="muted" style="margin-left:7px">Your description is visible to other students</p>
+        </div>
+        <button class="btn btn-primary" type="submit">Create group</button>
+      </form>
+    </main>
+    <nav class="bottom-nav">
+      <a href="home.html" class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M3.5 10.5 12 3.5l8.5 7V20.5h-5.5v-6h-6v6H3.5z"/></svg><span>Home</span></a>
+      <a href="search.html" class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Search</span></a>
+      <a href="groups.html" class="nav-item active"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="3"/><circle cx="5" cy="9.5" r="2.2"/><circle cx="19" cy="9.5" r="2.2"/><path d="M6.5 18c0-3 2.5-5 5.5-5s5.5 2 5.5 5z"/><path d="M1 18c0-2.3 1.6-4 4-4 .8 0 1.5.2 2.1.5A6.6 6.6 0 0 0 5.4 18zM23 18c0-2.3-1.6-4-4-4-.8 0-1.5.2-2.1.5a6.6 6.6 0 0 1 1.7 3.5z"/></svg><span>Groups</span></a>
+      <a href="schedule.html" class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2.5"/></svg><span>Schedule</span></a>
+      <a href="profile.html" class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="9.5" r="3.5"/><path d="M5.8 18.8c1.4-2.6 3.6-3.8 6.2-3.8s4.8 1.2 6.2 3.8"/></svg><span>Profile</span></a>
+    </nav>
+    <div class="toast" id="toast"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

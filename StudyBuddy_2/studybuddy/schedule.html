@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schedule | StudyBuddy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="phone">
+    <main class="screen">
+
+      <div class="schedule-header">
+        <h1 class="page-title">Schedules</h1>
+        <a class="bell-btn" href="reminders.html" aria-label="Reminder settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg><span class="dot"></span></a>
+      </div>
+      <div class="switcher" id="view-switcher">
+        <button data-view="day">Day</button>
+        <button data-view="week" class="active">Week</button>
+        <button data-view="month">Month</button>
+      </div>
+      <div id="week-view" style="display:flex;flex-direction:column;gap:12px">
+        <div class="week-label"><strong>Nov 16 – 22, 2026</strong><span class="muted">‹ &nbsp; Today &nbsp; ›</span></div>
+        <div class="week-strip">
+          <button class="day" data-day="16"><small>Mon</small><b>16</b><i class=""></i></button>
+          <button class="day" data-day="17"><small>Tue</small><b>17</b><i class="none"></i></button>
+          <button class="day" data-day="18"><small>Wed</small><b>18</b><i class=""></i></button>
+          <button class="day" data-day="19"><small>Thu</small><b>19</b><i class="none"></i></button>
+          <button class="day" data-day="20"><small>Fri</small><b>20</b><i class=""></i></button>
+          <button class="day active" data-day="21"><small>Sat</small><b>21</b><i class=""></i></button>
+          <button class="day" data-day="22"><small>Sun</small><b>22</b><i class=""></i></button>
+        </div>
+      </div>
+      <div id="month-view" class="hidden">
+        <div class="week-label" style="margin-bottom:10px"><strong>November 2026</strong></div>
+        <div class="month-grid"><span class="dow">Mon</span><span class="dow">Tue</span><span class="dow">Wed</span><span class="dow">Thu</span><span class="dow">Fri</span><span class="dow">Sat</span><span class="dow">Sun</span><span></span><span></span><span></span><span></span><span></span><span></span><button class="" data-month-day="1">1</button><button class="" data-month-day="2">2</button><button class="" data-month-day="3">3</button><button class="" data-month-day="4">4</button><button class="" data-month-day="5">5</button><button class="" data-month-day="6">6</button><button class="" data-month-day="7">7</button><button class="" data-month-day="8">8</button><button class="" data-month-day="9">9</button><button class="" data-month-day="10">10</button><button class="" data-month-day="11">11</button><button class="" data-month-day="12">12</button><button class="" data-month-day="13">13</button><button class="" data-month-day="14">14</button><button class="" data-month-day="15">15</button><button class="" data-month-day="16">16</button><button class="" data-month-day="17">17</button><button class="" data-month-day="18">18</button><button class="" data-month-day="19">19</button><button class="" data-month-day="20">20</button><button class="today" data-month-day="21">21</button><button class="has-session" data-month-day="22">22</button><button class="" data-month-day="23">23</button><button class="" data-month-day="24">24</button><button class="" data-month-day="25">25</button><button class="" data-month-day="26">26</button><button class="" data-month-day="27">27</button><button class="" data-month-day="28">28</button><button class="" data-month-day="29">29</button><button class="" data-month-day="30">30</button></div>
+        <p class="muted" style="margin-top:12px">Select Nov 21 or 22 to view your sessions.</p>
+      </div>
+      <section id="today-section">
+        <div class="day-heading"><h2>Today</h2><span>· Sat, Nov 21</span></div>
+        <div class="session-list" id="today-list" style="margin-top:10px">
+          <div class="session">
+            <div class="time"><b>4:00</b>PM<br>90 min</div>
+            <div class="details"><h3>Organic Chemistry Review</h3>Library · Room 3
+              <div class="attendees"><span class="avatars"><span></span><span></span><span></span></span>4 going</div></div>
+          </div>
+          <div class="session hidden" id="new-session">
+            <div class="time"><b>6:00</b>PM<br>60 min</div>
+            <div class="details"><h3>Calculus 101 study session</h3>Online · Video call</div>
+            <span class="badge badge-yellow">New</span>
+          </div>
+          <div class="session">
+            <div class="time"><b>7:30</b>PM<br>60 min</div>
+            <div class="details"><h3>Calculus II Practice</h3>Online · Video call
+              <div class="attendees"><span class="avatars"><span></span></span>with Nour</div></div>
+            <span class="badge badge-yellow">1:1</span>
+          </div>
+        </div>
+      </section>
+      <section id="tomorrow-section">
+        <div class="day-heading"><h2>Tomorrow</h2><span>· Sun, Nov 22</span></div>
+        <div class="session-list" style="margin-top:10px">
+          <div class="session">
+            <div class="time"><b>10:00</b>AM</div>
+            <div class="details"><h3>Midterm Prep: Data Structures</h3>Student Hub · Table 5</div>
+            <span class="badge badge-navy">Group</span>
+          </div>
+        </div>
+      </section>
+      <div style="height:70px;flex-shrink:0"></div>
+    </main>
+    <a class="fab" href="schedule-session.html">+ Schedule session</a>
+    <nav class="bottom-nav">
+      <a href="home.html" class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M3.5 10.5 12 3.5l8.5 7V20.5h-5.5v-6h-6v6H3.5z"/></svg><span>Home</span></a>
+      <a href="search.html" class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Search</span></a>
+      <a href="groups.html" class="nav-item"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="3"/><circle cx="5" cy="9.5" r="2.2"/><circle cx="19" cy="9.5" r="2.2"/><path d="M6.5 18c0-3 2.5-5 5.5-5s5.5 2 5.5 5z"/><path d="M1 18c0-2.3 1.6-4 4-4 .8 0 1.5.2 2.1.5A6.6 6.6 0 0 0 5.4 18zM23 18c0-2.3-1.6-4-4-4-.8 0-1.5.2-2.1.5a6.6 6.6 0 0 1 1.7 3.5z"/></svg><span>Groups</span></a>
+      <a href="schedule.html" class="nav-item active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2.5"/></svg><span>Schedule</span></a>
+      <a href="profile.html" class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="9.5" r="3.5"/><path d="M5.8 18.8c1.4-2.6 3.6-3.8 6.2-3.8s4.8 1.2 6.2 3.8"/></svg><span>Profile</span></a>
+    </nav>
+    <div class="toast" id="toast"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
