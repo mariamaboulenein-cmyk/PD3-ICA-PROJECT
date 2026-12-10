@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reminder settings | StudyBuddy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="phone">
+    <main class="screen">
+
+      <div class="settings-header">
+        <a class="navy-circle" href="schedule.html" aria-label="Back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></a>
+        <h1>Reminder settings</h1>
+        <span class="spacer-44"></span>
+      </div>
+      <div class="box row row-big">
+        <div><b>Study Notifications and reminders</b><span class="muted">Get notified before sessions</span></div>
+        <button class="toggle big on" aria-label="Study reminders"></button>
+      </div>
+      <p class="label-caps">Default remind time</p>
+      <div class="time-chips">
+        <button class="time-chip">At start</button>
+        <button class="time-chip">10 min</button>
+        <button class="time-chip selected">30 min</button>
+        <button class="time-chip">1 hour</button>
+        <button class="time-chip">1 day</button>
+      </div>
+      <p class="label-caps">How to notify me</p>
+      <div class="box">
+        <div class="row">Push notification<button class="toggle on" aria-label="Push notification"></button></div>
+        <div class="row">Email<button class="toggle" aria-label="Email"></button></div>
+        <div class="row">Add to phone calendar<button class="toggle on" aria-label="Add to phone calendar"></button></div>
+      </div>
+      <p class="label-caps">Quiet hours</p>
+      <div class="box">
+        <div class="row" style="padding:12px 14px">Mute reminders overnight<button class="toggle on" aria-label="Mute overnight"></button></div>
+        <div class="time-range"><div>From 11:00 PM</div><div>To 7:00 AM</div></div>
+      </div>
+      <p class="label-caps">Upcoming reminders</p>
+      <div class="box">
+        <div class="row">Organic Chemistry Review<span class="muted">Today 3:30 PM</span></div>
+        <div class="row">Calculus II Practice<span class="muted">Today 7:00 PM</span></div>
+      </div>
+      <button class="btn btn-primary save-settings" id="save-settings">Save settings</button>
+    </main>
+    <nav class="bottom-nav">
+      <a href="home.html" class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M3.5 10.5 12 3.5l8.5 7V20.5h-5.5v-6h-6v6H3.5z"/></svg><span>Home</span></a>
+      <a href="search.html" class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Search</span></a>
+      <a href="groups.html" class="nav-item"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="3"/><circle cx="5" cy="9.5" r="2.2"/><circle cx="19" cy="9.5" r="2.2"/><path d="M6.5 18c0-3 2.5-5 5.5-5s5.5 2 5.5 5z"/><path d="M1 18c0-2.3 1.6-4 4-4 .8 0 1.5.2 2.1.5A6.6 6.6 0 0 0 5.4 18zM23 18c0-2.3-1.6-4-4-4-.8 0-1.5.2-2.1.5a6.6 6.6 0 0 1 1.7 3.5z"/></svg><span>Groups</span></a>
+      <a href="schedule.html" class="nav-item active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2.5"/></svg><span>Schedule</span></a>
+      <a href="profile.html" class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="9.5" r="3.5"/><path d="M5.8 18.8c1.4-2.6 3.6-3.8 6.2-3.8s4.8 1.2 6.2 3.8"/></svg><span>Profile</span></a>
+    </nav>
+    <div class="toast" id="toast"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
