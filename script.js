@@ -336,16 +336,22 @@ if (saveProfile) {
 
 async function loadWeather() {
   const weatherElement = document.getElementById("weather-text");
-  if (!weatherElement) return;
+  const citySelect = document.getElementById("city-select");
+  if (!weatherElement || !citySelect) return;
+
+  const [lat, lon] = citySelect.value.split(",");
+  const cityName = citySelect.options[citySelect.selectedIndex].text;
+  weatherElement.textContent = "Loading weather for " + cityName + "...";
 
   try {
-    const response = await fetch("https://api.open-meteo.com/v1/forecast?latitude=30.04&longitude=31.23&current_weather=true");
+    const response = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current_weather=true`);
     const data = await response.json();
-    
+
     const temp = data.current_weather.temperature;
     const windspeed = data.current_weather.windspeed;
-    
-    weatherElement.textContent = `Temperature: ${temp}°C | Wind: ${windspeed} km/h (Good day for on-campus study!)`;
+    const time = new Date().toLocaleTimeString();
+
+    weatherElement.textContent = `${cityName}: ${temp}°C | Wind: ${windspeed} km/h (updated ${time})`;
   } catch (error) {
     weatherElement.textContent = "Unable to load live weather.";
     console.error("Weather API Error:", error);
@@ -354,4 +360,6 @@ async function loadWeather() {
 
 document.addEventListener("DOMContentLoaded", () => {
   loadWeather();
+  const weatherButton = document.getElementById("weather-btn");
+  if (weatherButton) weatherButton.addEventListener("click", loadWeather);
 });
