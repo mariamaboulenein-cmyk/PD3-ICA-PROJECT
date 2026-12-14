@@ -33,7 +33,14 @@
         <div><h3>Code Club</h3><p>Programming 102</p><p>7 members</p></div>
       </a>
 <div class="card" style="padding: 15px; margin: 15px 0;">
-        <h3 style="margin-bottom: 5px;">Campus Weather (Cairo)</h3>
+        <h3 style="margin-bottom: 5px;">Live Weather</h3>
+        <select id="city-select" class="select" style="margin: 8px 0;">
+          <option value="30.04,31.23">Cairo (campus)</option>
+          <option value="31.20,29.92">Alexandria</option>
+          <option value="24.09,32.90">Aswan</option>
+          <option value="27.91,34.33">Sharm El Sheikh</option>
+        </select>
+        <button id="weather-btn" class="btn btn-primary btn-small" type="button">Get weather</button>
         <p id="weather-text" class="muted" style="margin: 8px 0;">Checking weather...</p>
       </div>
       <h2 class="section-title">Upcoming sessions</h2>
